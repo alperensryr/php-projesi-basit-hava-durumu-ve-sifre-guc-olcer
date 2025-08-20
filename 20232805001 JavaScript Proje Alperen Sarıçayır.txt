@@ -1,0 +1,118 @@
+Zor ve basit iki proje yaptım birini yapacaksak eğer basit olanı yapacağım çünkü zor olanı yapmak için üstün JavaScript bilmem gerekiyor 
+
+
+
+
+
+BASİT OLAN PROJE
+
+Proje Başlığı: Şifre Güç Ölçer ve Özelleştirilebilir Şifre Oluşturucu
+
+Proje Açıklaması:
+
+Kullanıcıların girdikleri veya bu siteden oluşturdukları şifrelerin güvenlik seviyesini analiz edebileceği, özelleştirilmiş şifreler oluşturabileceği bir uygulamadır. Kullanıcılar şifrelerini girerek şifrenin gücünü ölçebilir veya isteğe göre özelleştirebileceği özel karakter, büyük küçük harf, rakam içeren özelleştirilmiş şifreler oluşturabilir. Ayrıca şifre uzunluğunu ayarlayarak karmaşıklık seviyesini de belirleyebilir.
+
+Proje Özellikleri:
+
+1. Şifre Güç Ölçer:
+
+Kullanıcıların girdikleri şifrenin güvenlik seviyesini (zayıf, orta, güçlü) anında analiz eder.
+
+Şifrenin uzunluğu, karakter çeşitliliği (büyük/küçük harf, rakam, özel karakter) gibi kriterlere göre güvenlik seviyesi belirler.
+
+
+
+2. Özelleştirilebilir Şifre Oluşturucu:
+
+Kullanıcı, şifre oluştururken aşağıdaki özellikleri seçebilir:
+
+Şifre Uzunluğu: Kullanıcı, karakter sayısını belirleyebilir (örneğin, 6 ila 20 karakter arasında).
+
+Karakter Türleri: Şifrede hangi karakterlerin kullanılacağını seçebilir:
+
+Küçük harfler
+
+Büyük harfler
+
+Rakamlar
+
+Özel karakterler (!@#$%^&*(), vb.)
+
+
+
+Seçimlere göre otomatik olarak rastgele şifre oluşturur ve bu şifrenin gücünü otomatik olarak gösterir.
+
+
+
+3. Kullanıcı Geri Bildirimi:
+
+Şifrenin güvenlik seviyesi, renklerle ifade edilir: zayıf şifreler kırmızı, orta şifreler sarı ve güçlü şifreler yeşil renkte gösterilir.
+
+Kullanıcı tarafından oluşturulan şifreler ve güvenlik seviyeleri ekranda otomatik olarak yansır.
+
+Örnek Kod:
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Şifre Güç Ölçer ve Özelleştirilebilir Şifre Oluşturucu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Şifre Güç Ölçer ve Oluşturucu</h1>
+
+        <!-- Şifre giriş alanı -->
+        <input type="password" id="password" placeholder="Şifrenizi Girin" oninput="checkPasswordStrength()">
+        <div id="strengthIndicator" class="indicator">Şifre Gücü: Zayıf</div>
+
+        <!-- Şifre oluşturucu seçenekleri -->
+        <h2>Şifre Oluşturucu</h2>
+        <label for="length">Şifre Uzunluğu:</label>
+        <input type="number" id="length" value="12" min="6" max="20">
+
+        <div>
+            <input type="checkbox" id="includeLower" checked> Küçük Harfler
+            <input type="checkbox" id="includeUpper" checked> Büyük Harfler
+            <input type="checkbox" id="includeNumbers" checked> Rakamlar
+            <input type="checkbox" id="includeSymbols" checked> Özel Karakterler
+        </div>
+
+        <button onclick="generatePassword()">Şifre Oluştur</button>
+        <input type="text" id="generatedPassword" placeholder="Oluşturulan Şifre" readonly>
+        <button onclick="copyPassword()">Kopyala</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+Proje Başlığı (ZOR OLAN): Sanal Bitki Yetiştirme/Bahçe Simülatörü
+
+Proje Açıklaması:
+Bu JavaScript tabanlı web uygulaması, kullanıcıların sanal ortamda herhangi bir ülke ve şehir seçerek o bölgenin hazır iklim koşullarıyla veya kendi iklim özelliklerini/iklim koşullarını/ toprak durumunu (ıslak, kuru, çöl toprağı, yağmur ormanları toprağı vb.) yaratarak veya kendi canlı konumlarını canlı konum izni vererek bir veya birden fazla bitki seçebilecekleri ve bu bitkileri seçerek kendi bahçelerini yaratabilecekleri ve bitkilerini bu bahçede yetiştirmesini sağlayan eğitici ve eğlenceli bir simülatör. Proje aşağıdaki özellikleri içerecek:
+
+1. Kullanıcılar çeşitli bitki türleri arasından seçim veya birden fazla seçim yapabilecek (çiçekler, sebzeler, kaktüs, meyve ağaçları, diğer ağaçlar vb.).
+
+2. Her bitkinin büyüme süreci gerçek zamanlı olarak animasyonlarla gösterilecek. İstenirse zaman ileri sarılabilecek ve bitkinin zamanla büyümesi gözlemlenebilecek.
+
+3. Kullanıcılar bitkilerine düzenli olarak su verme, gübreleme ve bakım yapma sorumluluğuna sahip olacak, bitki çeşidine göre fazla su verirlerse veya az su verirlerse bitkinin ona göre tahmini kalan ömrü ve bitki durumu ekranda yazacak.
+
+4. Farklı iklim koşulları ve mevsimler simüle edilecek, bunlar bitkilerin büyümesini etkileyecek. Kullanıcılar birden fazla bitki habitatı seçebilir, Amazon ormanları, Antalya seraları veya Sahra Çölü gibi.
+
+5. Hastalıklar ve zararlılarla mücadele etme mekanizmaları olacak.
+
+6. Kullanıcılar sanal bahçelerini istedikleri gibi tasarlayabilecek (örneğin çiçeklerle donatılmış bahçe, bitkileri taşımak vb.) ve diğer kullanıcılarla isterse online olarak paylaşabilecek. Diğer kullanıcıların bahçeleri istenirse online olarak, bahçe sahibinin kullanıcı adlarına göre, "Alperen2023 kullanıcı adlı oyuncunun "Benim Bahçem" isimli bahçesi, tarih 01.01.2053 ve geçen yıl/ay/gün/saat/dakika/saniye sayısı 35 yıl/5 ay/1 gün/3 dakika/35 saniye şeklinde ekrandaki bu bilgilerle birlikte canlı olarak paylaşılabilecek.
+
+7. Bitki yetiştirme hakkında bilgilendirici içerikler ve ipuçları sunulacak.
+
+8. Kullanıcılar başarılarına göre puanlar ve rozetler kazanacak.
+
+9. Topluluk özellikleri ile kullanıcılar birbirlerine tavsiyeler verebilecek ve deneyimlerini paylaşabilecek.
+
+10. İstenirse o anki konumun veya seçilen konumun gerçek dünya hava durumu verilerine bağlanarak, kullanıcının bulunduğu yerdeki gerçek hava koşullarına göre sanal bitkiler etkilenebilecek. Proje hem eğitici hem de eğlenceli olması nedeniyle geniş bir kullanıcı kitlesine hitap edebilir ve çevre bilinci oluşturmaya katkıda bulunabilir.

@@ -1,0 +1,50 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Örneği</title>
+</head>
+<body>
+    <script>
+        const meyveler = ['elma', 'muz', 'üzüm', 'kivi']; // Meyve isimlerini içeren bir dizi oluşturur.
+        const uzumVarMi = meyveler.some(meyve => meyve === 'üzüm'); // 'üzüm' meyvesinin dizide olup olmadığını kontrol eder.
+        console.log(uzumVarMi); // 'üzüm' varsa true, yoksa false yazdırır.
+
+        const yaslar = [22, 34, 29, 41]; // Yaşları içeren bir dizi oluşturur.
+        const hepsiYetiskinMi = yaslar.every(yas => yas >= 18); // Tüm yaşların 18 veya daha büyük olup olmadığını kontrol eder.
+        console.log(hepsiYetiskinMi); // Tüm yaşlar yetişkin ise true, değilse false yazdırır.
+
+        const sayilar = [5, 12, 8, 130, 44]; // Sayıları içeren bir dizi oluşturur.
+        const buyukSayi = sayilar.find(sayi => sayi > 10); // 10'dan büyük ilk sayıyı bulur.
+        console.log(buyukSayi); // Bulunan sayıyı yazdırır.
+
+        const harfler = ['a', 'b', 'c']; // Harfleri içeren bir dizi oluşturur.
+        const dahaFazlaHarf = ['d', 'e', 'f']; // Ek harfleri içeren bir dizi oluşturur.
+        const tumHarfler = [...harfler, ...dahaFazlaHarf]; // İki diziyi birleştirir.
+        console.log(tumHarfler); // Birleştirilmiş harfleri yazdırır.
+
+        const urunler = [ // Ürünleri içeren bir dizi oluşturur.
+            { id: 1, isim: 'Dizüstü Bilgisayar', fiyat: 1200 },
+            { id: 2, isim: 'Telefon', fiyat: 800 },
+            { id: 3, isim: 'Tablet', fiyat: 450 }
+        ];
+
+        const pahaliMi = urunler.some(urun => urun.fiyat > 1000); // Fiyatı 1000'den büyük olan en az bir ürün olup olmadığını kontrol eder.
+        console.log(pahaliMi); // En az bir pahalı ürün varsa true, yoksa false yazdırır.
+
+        const hepsiUygunMu = urunler.every(urun => urun.fiyat < 1500); // Tüm ürünlerin fiyatlarının 1500'den düşük olup olmadığını kontrol eder.
+        console.log(hepsiUygunMu); // Tüm ürünler uygun fiyatlıysa true, değilse false yazdırır.
+
+        const tabletBul = urunler.find(urun => urun.isim === 'Tablet'); // 'Tablet' isimli ürünü bulur.
+        console.log(tabletBul); // Bulunan ürünü yazdırır.
+
+        const yeniUrunler = [ // Yeni ürünleri içeren bir dizi oluşturur.
+            { id: 4, isim: 'Monitör', fiyat: 300 }
+        ];
+        const guncelUrunListesi = [...urunler, ...yeniUrunler]; // Eski ve yeni ürünleri birleştirir.
+        console.log(guncelUrunListesi); // Güncellenmiş ürün listesini yazdırır.
+    </script>
+</body>
+</html>
