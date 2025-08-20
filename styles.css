@@ -1,0 +1,32 @@
+body {
+    background-color: #f8f9fa;
+    padding-top: 20px;
+}
+
+.current-weather {
+    background-color: #e3f2fd;
+}
+
+.card {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.list-group-item {
+    background-color: transparent;
+}
+
+@media (max-width: 768px) {
+    .display-4 {
+        font-size: 2rem;
+    }
+    
+    .col-md-2 {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+}
